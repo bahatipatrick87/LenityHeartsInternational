@@ -1,0 +1,184 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+ * LHO design tokens. Deep blue (trust) and green (growth) carry the identity;
+ * warm terracotta marks giving; purple is reserved for the MHASI campaign.
+ * "ink" is the deep navy used for full-bleed bands in both themes.
+ */
+:root {
+  --background: hsl(0 0% 100%);
+  --foreground: hsl(216 33% 13%);
+  --card: hsl(0 0% 100%);
+  --card-foreground: hsl(216 33% 13%);
+  --muted: hsl(40 33% 96%);
+  --muted-foreground: hsl(215 14% 38%);
+  --border: hsl(215 22% 89%);
+  --input: hsl(215 20% 82%);
+  --ring: hsl(214 72% 35%);
+
+  --primary: hsl(214 72% 24%);
+  --primary-foreground: hsl(0 0% 100%);
+  --primary-soft: hsl(214 70% 95%);
+
+  --secondary: hsl(152 62% 29%);
+  --secondary-foreground: hsl(0 0% 100%);
+  --secondary-soft: hsl(148 45% 93%);
+
+  --accent: hsl(13 74% 45%);
+  --accent-foreground: hsl(0 0% 100%);
+  --accent-soft: hsl(18 90% 95%);
+
+  --mhasi: hsl(268 50% 45%);
+  --mhasi-foreground: hsl(0 0% 100%);
+  --mhasi-soft: hsl(268 60% 96%);
+
+  --ink: hsl(214 70% 17%);
+  --ink-foreground: hsl(0 0% 100%);
+  --leaf: hsl(145 63% 52%);
+
+  --radius: 0.875rem;
+}
+
+.dark {
+  --background: hsl(216 35% 7%);
+  --foreground: hsl(210 30% 95%);
+  --card: hsl(216 30% 10.5%);
+  --card-foreground: hsl(210 30% 95%);
+  --muted: hsl(216 28% 12%);
+  --muted-foreground: hsl(215 15% 70%);
+  --border: hsl(216 22% 20%);
+  --input: hsl(216 20% 28%);
+  --ring: hsl(212 85% 70%);
+
+  --primary: hsl(212 85% 72%);
+  --primary-foreground: hsl(216 50% 9%);
+  --primary-soft: hsl(214 40% 16%);
+
+  --secondary: hsl(150 52% 55%);
+  --secondary-foreground: hsl(216 50% 8%);
+  --secondary-soft: hsl(150 30% 14%);
+
+  --accent: hsl(15 85% 66%);
+  --accent-foreground: hsl(216 50% 8%);
+  --accent-soft: hsl(15 35% 15%);
+
+  --mhasi: hsl(268 75% 78%);
+  --mhasi-foreground: hsl(268 50% 12%);
+  --mhasi-soft: hsl(268 25% 16%);
+
+  --ink: hsl(216 45% 12%);
+  --ink-foreground: hsl(0 0% 100%);
+  --leaf: hsl(145 60% 58%);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-soft: var(--primary-soft);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary-soft: var(--secondary-soft);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent-soft: var(--accent-soft);
+  --color-mhasi: var(--mhasi);
+  --color-mhasi-foreground: var(--mhasi-foreground);
+  --color-mhasi-soft: var(--mhasi-soft);
+  --color-ink: var(--ink);
+  --color-ink-foreground: var(--ink-foreground);
+  --color-leaf: var(--leaf);
+
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-fraunces), ui-serif, Georgia, serif;
+
+  --radius-sm: calc(var(--radius) - 6px);
+  --radius-md: calc(var(--radius) - 3px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 6px);
+  --radius-2xl: calc(var(--radius) + 12px);
+
+  --animate-fade-up: fade-up 0.4s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  --animate-scale-in: scale-in 0.4s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+
+  @keyframes fade-up {
+    from { opacity: 0; transform: translateY(14px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes scale-in {
+    from { opacity: 0; transform: scale(0.92); }
+    to { opacity: 1; transform: scale(1); }
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  h1, h2, h3 {
+    @apply font-display tracking-tight text-balance;
+    font-optical-sizing: auto;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  ::selection {
+    background: color-mix(in oklab, var(--leaf) 40%, transparent);
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-ring;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-delay: 0ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@utility container-page {
+  margin-inline: auto;
+  width: 100%;
+  max-width: 80rem;
+  padding-inline: 1.25rem;
+  @media (width >= 40rem) {
+    padding-inline: 2rem;
+  }
+}
+
+@utility section-y {
+  padding-block: 5rem;
+  @media (width >= 48rem) {
+    padding-block: 7rem;
+  }
+}
+
+/* Soft light pools on the deep-navy bands. */
+@utility ink-glow {
+  background-color: var(--ink);
+  background-image:
+    radial-gradient(60rem 30rem at 110% -10%, color-mix(in oklab, var(--leaf) 22%, transparent), transparent 60%),
+    radial-gradient(40rem 26rem at -10% 120%, color-mix(in oklab, hsl(214 90% 55%) 25%, transparent), transparent 60%);
+}
