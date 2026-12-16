@@ -21,7 +21,7 @@ export const metadata: Metadata = {
 
 const partnershipEmail = mailto(
   "School Partnership Inquiry",
-  `Hello ${site.name},\n\nI am interested in learning more about partnering with your organisation.\n\nSchool Name: \nLocation: \nContact Person: \n\nPlease share more information about your school partnership programs.\n\nThank you!`,
+  `Hello ${site.name},\n\nI am interested in learning more about partnering with your organisation.\n\nSchool Name: \nLocation: \nContact Person: \n\nPlease share more information about your school partnership programmes.\n\nThank you!`,
 );
 
 const paths = [

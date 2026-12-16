@@ -23,7 +23,7 @@ export const articles: Article[] = [
   {
     kind: "external",
     slug: "volunteer-of-the-month-november-2025",
-    title: "Volunteer of the Month - November 2025",
+    title: "Volunteer of the Month: November 2025",
     excerpt:
       "Meet our incredible volunteer of the month! Their dedication and passion for community service exemplifies what it means to rise by lifting others. Learn about their inspiring contributions to Lenity Hearts Organisation.",
     author: "Lenity Hearts Organisation",
@@ -40,7 +40,7 @@ export const articles: Article[] = [
       "In a world where challenges such as unequal access to quality education, healthcare, and economic opportunities persist, the need for sustainable community empowerment has never been greater.",
     author: "Ssekyewa Jessy Kavuma",
     date: "2025-02-02",
-    displayDate: "February 2, 2025",
+    displayDate: "2 February 2025",
     body: [
       { type: "h2", text: "Introduction" },
       { type: "p", text: "In a world where challenges such as unequal access to quality education, healthcare, and economic opportunities persist, the need for sustainable community empowerment has never been greater. At Lenity Hearts Organisation, our passion stems from the belief that every individual deserves a chance to thrive. Guided by our motto, “We rise by lifting others,” we are dedicated to creating a ripple effect of positive change within communities." },
@@ -65,13 +65,13 @@ export const articles: Article[] = [
       { type: "p", text: "No single organisation can address all challenges alone. We partner with local leaders, government agencies, and international organisations to amplify our impact." },
       { type: "h3", text: "4. Empowerment Through Education" },
       { type: "p", text: "Education is a powerful tool for transformation. From supporting girls in schools to providing professional development for teachers, we ensure that education reaches those who need it most." },
-      { type: "h2", text: "Programs and Initiatives" },
+      { type: "h2", text: "Programmes and Initiatives" },
       { type: "h3", text: "Girls' Education Support" },
       { type: "p", text: "We provide scholarships, mentorship, and sanitary products to ensure girls remain in school and achieve their full potential." },
       { type: "h3", text: "Teacher Training and Development" },
       { type: "p", text: "Equipping educators with modern teaching methods and resources to improve learning outcomes." },
       { type: "h3", text: "Environmental Conservation" },
-      { type: "p", text: "Through tree-planting campaigns and waste management programs, we promote sustainability and environmental stewardship." },
+      { type: "p", text: "Through tree-planting campaigns and waste management programmes, we promote sustainability and environmental stewardship." },
       { type: "h3", text: "Healthcare Outreach" },
       { type: "p", text: "Offering medical camps, health education, and support for underserved communities." },
       { type: "h2", text: "Challenges We Face" },

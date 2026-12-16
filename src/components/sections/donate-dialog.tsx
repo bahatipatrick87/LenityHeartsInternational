@@ -20,7 +20,7 @@ export function DonateDialogButton({ className }: { className?: string }) {
         <DialogDescription className="sr-only">
           Choose an amount in US dollars and how you would like to pay to Lenity Hearts Organisation.
         </DialogDescription>
-        <DonationBox />
+        <DonationBox showImpact />
         <p className="mt-3 text-center text-sm">
           <Link href="/donate" className="inline-flex items-center gap-1 text-white/85 hover:text-white">
             Open the full donation page <ArrowUpRight className="size-4" aria-hidden="true" />

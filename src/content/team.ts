@@ -22,10 +22,10 @@ export const leaders: Leader[] = [
     photo: "/images/team/jessy-ssekyewa.jpg",
   },
   {
-    name: "Elizabeth Namugerwa",
+    name: "Namugerwa Elizabeth",
     role: "Co-Founder & Vice Executive Director",
     email: "elizabethbethliz001@gmail.com",
-    bio: "Elizabeth is a co-founder and the Vice Executive Director of Lenity Hearts Organisation, with a strong passion for community transformation, women and children empowerment, and economic development. She is known for her brilliance, determination, and hardworking nature, bringing thoughtful insight and guidance to the organisation's programs and strategic direction. In her leadership role, Elizabeth supports initiatives that promote sustainable livelihoods, social inclusion, and long-term community impact, driven by her belief in empowering people to build better futures for themselves and their communities.",
+    bio: "Elizabeth is a co-founder and the Vice Executive Director of Lenity Hearts Organisation, with a strong passion for community transformation, women and children empowerment, and economic development. She is known for her brilliance, determination, and hardworking nature, bringing thoughtful insight and guidance to the organisation's programmes and strategic direction. In her leadership role, Elizabeth supports initiatives that promote sustainable livelihoods, social inclusion, and long-term community impact, driven by her belief in empowering people to build better futures for themselves and their communities.",
   },
   {
     name: "Muwanguzi Moses",
@@ -47,7 +47,7 @@ export const leaders: Leader[] = [
   },
   {
     name: "Nakakembo Brenda",
-    role: "Programs Manager",
+    role: "Programmes Manager",
     email: "brendahpercy@gmail.com",
   },
 ];

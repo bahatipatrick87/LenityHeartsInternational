@@ -69,5 +69,7 @@ export const amountImpact: Record<number, string> = {
 };
 
 export function formatUsd(amount: number) {
-  return new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 2, minimumFractionDigits: 0 }).format(amount);
+  // Whole dollars as "$50"; amounts with cents always show two digits ("$37.50", not "$37.5").
+  const cents = Number.isInteger(amount) ? 0 : 2;
+  return new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", minimumFractionDigits: cents, maximumFractionDigits: cents }).format(amount);
 }

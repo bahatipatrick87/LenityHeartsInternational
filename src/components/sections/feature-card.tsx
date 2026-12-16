@@ -27,7 +27,7 @@ export function FeatureCard({ feature, tone = "secondary", index }: { feature: F
             <Icon className="size-5 sm:size-6" aria-hidden="true" />
           </span>
           {index !== undefined && (
-            <span className="hidden font-display text-sm text-muted-foreground/70 sm:inline">{String(index + 1).padStart(2, "0")}</span>
+            <span className="hidden font-display text-sm text-muted-foreground sm:inline">{String(index + 1).padStart(2, "0")}</span>
           )}
         </div>
         <div className="min-w-0">

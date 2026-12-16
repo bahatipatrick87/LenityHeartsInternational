@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { existsSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { mainNav } from "./site.ts";
-import { amountImpact, donationAmounts } from "./donations.ts";
+import { amountImpact, donationAmounts, formatUsd } from "./donations.ts";
 
 const appDir = fileURLToPath(new URL("../app/", import.meta.url));
 const pageExists = (path) => existsSync(`${appDir}${path === "/" ? "" : path.slice(1) + "/"}page.tsx`);
@@ -40,5 +40,13 @@ describe("donation amounts", () => {
 
   test("each suggested amount has a published impact example", () => {
     for (const amount of donationAmounts) assert.ok(amountImpact[amount], `no impact text for $${amount}`);
+  });
+});
+
+describe("money formatting", () => {
+  test("whole dollars have no cents, other amounts always two digits", () => {
+    assert.equal(formatUsd(50), "$50");
+    assert.equal(formatUsd(37.5), "$37.50");
+    assert.equal(formatUsd(1250), "$1,250");
   });
 });

@@ -25,7 +25,7 @@ export function PageHero({ eyebrow, title, description, image, children, breadcr
         <div className="animate-fade-up">
           {breadcrumb && (
             <nav aria-label="Breadcrumb" className="mb-6 flex items-center gap-1.5 text-sm text-white/60">
-              <Link href="/" className="hover:text-white">
+              <Link href="/" className="-my-1 inline-block py-1 hover:text-white">
                 Home
               </Link>
               <ChevronRight className="size-3.5" aria-hidden="true" />

@@ -12,6 +12,7 @@ const explore = [
   { href: "/team#governance", label: "Governance" },
   { href: "/team#safeguarding", label: "Safeguarding" },
   { href: "/stories", label: "Stories" },
+  { href: "/get-involved", label: "Get Involved" },
   { href: "/contact", label: "Contact" },
 ];
 

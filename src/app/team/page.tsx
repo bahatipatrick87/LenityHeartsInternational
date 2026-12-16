@@ -142,7 +142,7 @@ export default function TeamPage() {
               <p className="flex items-center gap-2 font-semibold">
                 <ShieldCheck className="size-5" aria-hidden="true" /> Report a concern
               </p>
-              <p className="mt-2 text-sm leading-relaxed text-white/80">
+              <p className="mt-2 text-sm leading-relaxed opacity-85">
                 If you are worried about the safety or treatment of anyone involved in our work, tell us. Every report is
                 handled confidentially and acted on.
               </p>

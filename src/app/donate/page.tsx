@@ -12,7 +12,7 @@ import mhasiGirls from "@/assets/mhasi-girls.jpg";
 export const metadata: Metadata = {
   title: "Donate — Support Community-Led Action",
   description:
-    "Donate to Lenity Hearts Organisation in US dollars by card, PayPal, Mobile Money or bank transfer. Your donation supports girls' menstrual health, fruit trees in schools and skills for young people in Uganda.",
+    "Donate to Lenity Hearts Organisation in US dollars by card, Mobile Money or bank transfer. Your donation supports girls' menstrual health, fruit trees in schools and skills for young people in Uganda.",
   alternates: { canonical: "/donate" },
   openGraph: { url: "/donate" },
 };
@@ -31,7 +31,7 @@ export default function DonatePage() {
         <div className="container-page grid gap-10 pb-16 pt-14 md:pt-20 lg:grid-cols-[1fr_1.1fr] lg:items-start lg:gap-14 lg:pb-24">
           <div className="lg:pt-4">
             <nav aria-label="Breadcrumb" className="flex items-center gap-1.5 text-sm text-white/60">
-              <Link href="/" className="hover:text-white">
+              <Link href="/" className="-my-1 inline-block py-1 hover:text-white">
                 Home
               </Link>
               <ChevronRight className="size-3.5" aria-hidden="true" />
@@ -129,7 +129,7 @@ export default function DonatePage() {
               transaction needs at least two authorised signatories and supporting documents, and funds are used only for
               approved purposes. We prepare annual financial statements and report to our members every year.
             </p>
-            <Link href="/about#governance" className="mt-5 inline-flex items-center gap-1.5 py-1 text-sm font-semibold text-primary hover:underline">
+            <Link href="/team#governance" className="mt-5 inline-flex items-center gap-1.5 py-1 text-sm font-semibold text-primary hover:underline">
               How we are governed <ArrowRight className="size-4" aria-hidden="true" />
             </Link>
           </article>
@@ -144,10 +144,10 @@ export default function DonatePage() {
               find the best way to put it to work in the community.
             </p>
             <div className="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold">
-              <Link href="/contact?topic=in-kind" className="inline-flex items-center gap-1.5 text-primary hover:underline">
+              <Link href="/contact?topic=in-kind" className="inline-flex items-center gap-1.5 py-2 text-primary hover:underline">
                 Give items <ArrowRight className="size-4" aria-hidden="true" />
               </Link>
-              <Link href="/contact?topic=partnering" className="inline-flex items-center gap-1.5 text-primary hover:underline">
+              <Link href="/contact?topic=partnering" className="inline-flex items-center gap-1.5 py-2 text-primary hover:underline">
                 Sponsor or partner <ArrowRight className="size-4" aria-hidden="true" />
               </Link>
             </div>

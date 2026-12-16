@@ -78,7 +78,7 @@ const programmes = [
 ];
 
 const ways = [
-  { title: "Donate", text: "One-time or monthly. Every dollar goes to community work in Uganda.", href: "/donate", icon: Heart, tone: "text-accent bg-accent-soft", external: false },
+  { title: "Donate", text: "One-time or monthly. Your donation supports community work in Uganda.", href: "/donate", icon: Heart, tone: "text-accent bg-accent-soft", external: false },
   { title: "Become a volunteer", text: "Tree planting, outreach, mentoring, events or skills-based support.", href: "/get-involved#volunteer", icon: HandHeart, tone: "text-secondary bg-secondary-soft", external: false },
   { title: "Partner with LHO", text: "Bring HEI and menstrual health support to your school, business or institution.", href: "/get-involved#partner", icon: Handshake, tone: "text-primary bg-primary-soft", external: false },
   { title: "Become a member", text: "Join a community dedicated to education, conservation and sustainable development.", href: site.forms.membership, icon: Users, tone: "text-mhasi bg-mhasi-soft", external: true },
@@ -489,7 +489,7 @@ export default function HomePage() {
               <SectionHeading eyebrow="From the field" title="Moments of impact" />
               <Link
                 href="/stories#gallery"
-                className="hidden items-center gap-1.5 text-sm font-semibold text-primary hover:underline sm:inline-flex"
+                className="hidden items-center gap-1.5 py-2 text-sm font-semibold text-primary hover:underline sm:inline-flex"
               >
                 Full gallery <ArrowUpRight className="size-4" aria-hidden="true" />
               </Link>
@@ -515,7 +515,7 @@ export default function HomePage() {
           <div>
             <div className="flex items-end justify-between gap-6">
               <SectionHeading eyebrow="Stories & updates" title="Latest news" />
-              <Link href="/stories#articles" className="inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:underline">
+              <Link href="/stories#articles" className="inline-flex items-center gap-1.5 py-2 text-sm font-semibold text-primary hover:underline">
                 All stories <ArrowRight className="size-4" aria-hidden="true" />
               </Link>
             </div>
@@ -538,16 +538,16 @@ export default function HomePage() {
             />
             <div className="relative grid gap-10 p-8 md:p-14 lg:grid-cols-[1.2fr_0.8fr] lg:items-center">
               <div>
-                <p className="text-sm font-semibold uppercase tracking-[0.2em] opacity-80">Make a difference today</p>
+                <p className="text-sm font-semibold uppercase tracking-[0.2em] opacity-95">Make a difference today</p>
                 <h2 className="mt-4 text-3xl font-medium leading-tight sm:text-4xl md:text-5xl">
                   Your donation lifts a whole community.
                 </h2>
-                <p className="mt-4 max-w-lg text-white/85">
-                  Pick an amount in US dollars and pay securely by card, PayPal, Mobile Money or bank transfer.
+                <p className="mt-4 max-w-lg text-white/95">
+                  Pick an amount in US dollars and pay securely by card, Mobile Money or bank transfer.
                 </p>
               </div>
               <div className="flex flex-col gap-3 rounded-2xl bg-white/10 p-6 backdrop-blur-sm">
-                <p className="text-sm opacity-90">One-time or monthly. Every dollar goes to community work in Uganda.</p>
+                <p className="text-sm">One-time or monthly. Your donation supports community work in Uganda.</p>
                 <Button asChild variant="light" size="lg" className="w-full">
                   <Link href="/donate">
                     <Heart className="fill-current" /> Donate now

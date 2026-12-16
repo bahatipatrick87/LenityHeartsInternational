@@ -40,9 +40,10 @@ To add a team photo, put it in `public/images/team/` and set `photo` for that pe
 
 ## Donations
 
-Donations are in US dollars, one-time or monthly. Each payment method (Donorbox card form, PayPal, Revolut, Mobile
-Money, bank transfer) appears as soon as LHO's official details are filled in `donations.ts`. Card numbers are never
-entered on this site.
+Donations are in US dollars, one-time or monthly. Donors pay by card, Mobile Money or bank transfer. Card payments go
+through a Flutterwave payment link (`online` in `donations.ts`), because Stripe and PayPal don't serve Ugandan
+organisations. Each method switches on as soon as LHO's official details are filled in. Card numbers are never entered
+on this site.
 
 ## Deployment
 
@@ -54,8 +55,8 @@ redeploy.
 
 ## Still needed from LHO
 
-- [ ] Payment details (Donorbox, PayPal, Mobile Money, bank)
-- [ ] A custom domain
+- [ ] Payment details: a Flutterwave payment link, Mobile Money number and bank details
+- [ ] A custom domain (planned for later; the site stays on Vercel for now)
 - [ ] The registration number for the footer
 - [ ] Photos and bios for team members still showing initials
 - [ ] A high-resolution logo

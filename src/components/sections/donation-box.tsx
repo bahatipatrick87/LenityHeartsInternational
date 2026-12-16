@@ -40,13 +40,15 @@ const steps = ["Amount", "Details", "Payment"] as const;
 
 const methods: { id: Method; label: string; hint: string; available: boolean }[] = [
   { id: "card", label: "Credit / debit card", hint: "Visa, Mastercard & more", available: true },
-  { id: "paypal", label: "PayPal", hint: "Pay with your PayPal account", available: true },
+  // PayPal and Revolut only appear once LHO adds an account; neither reliably receives payments for a Ugandan organisation.
+  { id: "paypal", label: "PayPal", hint: "Pay with your PayPal account", available: Boolean(channels.paypalUrl) },
   { id: "revolut", label: "Revolut", hint: "Pay from your Revolut app", available: Boolean(channels.revolutHandle) },
   { id: "mobile", label: "Mobile Money", hint: "MTN or Airtel (Uganda)", available: true },
   { id: "bank", label: "Bank transfer", hint: "Local or international", available: true },
 ];
 
-export function DonationBox({ className }: { className?: string }) {
+/** `showImpact` lists what each amount achieves; pages that already show that list next to the box leave it off. */
+export function DonationBox({ className, showImpact = false }: { className?: string; showImpact?: boolean }) {
   const ids = useId();
   const [step, setStep] = useState<Step>(1);
   const [frequency, setFrequency] = useState<Frequency>("once");
@@ -212,13 +214,15 @@ export function DonationBox({ className }: { className?: string }) {
               </Button>
             </form>
 
-            <ul className="mt-7 space-y-2 border-t pt-6 text-sm text-muted-foreground">
-              {Object.entries(amountImpact).map(([value, text]) => (
-                <li key={value}>
-                  <strong className="text-foreground">{formatUsd(Number(value))}</strong> {text}.
-                </li>
-              ))}
-            </ul>
+            {showImpact && (
+              <ul className="mt-7 space-y-2 border-t pt-6 text-sm text-muted-foreground">
+                {Object.entries(amountImpact).map(([value, text]) => (
+                  <li key={value}>
+                    <strong className="text-foreground">{formatUsd(Number(value))}</strong> {text}.
+                  </li>
+                ))}
+              </ul>
+            )}
           </div>
         )}
 

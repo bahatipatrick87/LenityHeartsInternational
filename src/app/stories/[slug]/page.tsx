@@ -69,7 +69,7 @@ export default async function ArticlePage({ params }: Props) {
     <article>
       <header className="ink-glow text-ink-foreground">
         <div className="container-page max-w-4xl py-16 md:py-24">
-          <Link href="/stories" className="inline-flex items-center gap-2 text-sm text-white/70 hover:text-white">
+          <Link href="/stories" className="inline-flex items-center gap-2 py-2 text-sm text-white/70 hover:text-white">
             <ArrowLeft className="size-4" aria-hidden="true" /> Back to Stories
           </Link>
           <h1 className="mt-8 text-4xl font-medium leading-[1.1] md:text-6xl">{article.title}</h1>

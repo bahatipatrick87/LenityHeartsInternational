@@ -110,7 +110,7 @@ export default function ProgrammesPage() {
               </h2>
               <div className="mt-6 space-y-5 text-lg leading-relaxed text-foreground/85">
                 <p>
-                  Our flagship fruit tree planting programme, launched to address the dual challenges of malnutrition and
+                  HEI is our flagship fruit-tree planting programme, launched to tackle the dual challenges of malnutrition and
                   climate change in schools across Uganda. Through HEI, we plant fruit-bearing trees in schools, providing
                   sustainable nutrition sources while simultaneously combating environmental degradation.
                 </p>
@@ -150,7 +150,7 @@ export default function ProgrammesPage() {
               </h2>
               <div className="mt-6 space-y-5 text-lg leading-relaxed text-foreground/85">
                 <p>
-                  Recognizing that lack of access to menstrual hygiene products is a significant barrier to girls&apos;
+                  Recognising that lack of access to menstrual hygiene products is a significant barrier to girls&apos;
                   education, our Menstrual Health Initiative provides sanitary pads and comprehensive health education to
                   girls in vulnerable communities.
                 </p>
