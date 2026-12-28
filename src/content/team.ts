@@ -58,7 +58,13 @@ export const leaders: Leader[] = [
   {
     name: "Bahati Patrick",
     role: "Partnerships & Research Mobilisation",
-    bio: "Patrick leads Partnerships and Research Mobilisation at Lenity Hearts Organisation. The role connects LHO with partners, funders and institutions that share its mission, and gathers the research and evidence that shape new programmes and proposals. By building these relationships and grounding decisions in real data, Patrick helps LHO grow its reach while staying accountable to the communities it serves.",
+    bio: "Patrick is part of LHO's Partnerships and Research Mobilisation team, led by Namugerwa Elizabeth. The team connects Lenity Hearts Organisation with partners, funders and institutions that share its mission, and gathers the research and evidence that shape new programmes and proposals. By identifying funding opportunities, supporting grant applications and grounding decisions in real data, Patrick helps LHO grow its reach while staying accountable to the communities it serves.",
     photo: "/images/team/patrick-bahati.jpg",
+  },
+  {
+    name: "Kiyemba Steven",
+    role: "Partnerships & Research Mobilisation",
+    bio: "Steven is part of LHO's Partnerships and Research Mobilisation team, led by Namugerwa Elizabeth. The team builds strategic partnerships and stakeholder relationships, identifies funding opportunities and mobilises the resources that keep LHO's programmes going. Steven also helps carry out research that supports evidence-based project development, so that every partnership and proposal reflects the real needs of the communities LHO serves.",
+    photo: "/images/team/steven-kiyemba.jpg",
   },
 ];
