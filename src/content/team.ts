@@ -55,4 +55,10 @@ export const leaders: Leader[] = [
     bio: "Brenda is the Programmes Manager of Lenity Hearts Organisation. She oversees the planning and delivery of LHO's programmes, including the Hearts for the Earth Initiative, the Menstrual Health Initiative and MHASI 2026, and Skills for Economic Empowerment. Working closely with communities, volunteers and partners, she helps turn plans into practical action on the ground, follows progress and makes sure each activity responds to real local needs.",
     email: "brendahpercy@gmail.com",
   },
+  {
+    name: "Bahati Patrick",
+    role: "Partnerships & Research Mobilisation",
+    bio: "Patrick leads Partnerships and Research Mobilisation at Lenity Hearts Organisation. The role connects LHO with partners, funders and institutions that share its mission, and gathers the research and evidence that shape new programmes and proposals. By building these relationships and grounding decisions in real data, Patrick helps LHO grow its reach while staying accountable to the communities it serves.",
+    photo: "/images/team/patrick-bahati.jpg",
+  },
 ];
