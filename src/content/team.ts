@@ -45,6 +45,7 @@ export const leaders: Leader[] = [
   {
     name: "Nakanjako Patricia Pamela",
     role: "Public Relations Officer",
+    bio: "Patricia is the Public Relations Officer of Lenity Hearts Organisation. She looks after how LHO communicates with the communities it serves, its partners and its supporters, sharing the stories, campaigns and programme updates that show the difference our work makes. Through her role, she helps build trust and lasting relationships, making sure every message reflects LHO's values of transparency, respect and community-led action.",
     email: "patriciapamnakanjako@gmail.com",
     photo: "/images/team/patricia-nakanjako.jpg",
   },
