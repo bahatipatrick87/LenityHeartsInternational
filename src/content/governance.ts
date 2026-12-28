@@ -41,7 +41,7 @@ export const objectives = [
 
 /** Executive Committee office bearers (constitution, Article 4). */
 export const executiveCommittee = [
-  { role: "Executive Director / Chairperson", name: "Ssekyewa Jessy" },
+  { role: "Executive Director / Chairperson", name: "Ssekyewa Jessy Kavuma" },
   { role: "Vice Executive Director / Vice Chairperson", name: "Namugerwa Elizabeth" },
   { role: "Secretary", name: "Muwanguzi Moses" },
   { role: "Finance Secretary / Treasurer", name: "Nabibisi Racheal" },

@@ -14,36 +14,39 @@ export type Leader = {
 
 export const leaders: Leader[] = [
   {
-    name: "Ssekyewa Jessy",
+    name: "Ssekyewa Jessy Kavuma",
     role: "Co-Founder & Executive Director",
     email: "phenomjessy@gmail.com",
-    bio: "Jessy is an educator, community leader, and advocate for social transformation. With a background in Education (Mathematics & Geography), he has dedicated his work to empowering young people, supporting girls in schools, and promoting environmental conservation. Jessy believes in leadership rooted in compassion and service, and he continues to guide Lenity Hearts Organisation with a strong commitment to transparency, collaboration, and growth. His vision is simple but powerful — when one person rises, a community rises with them.",
+    bio: "Jessy is an educator, community leader and advocate for social transformation. With a background in Education (Mathematics and Geography), he has dedicated his work to empowering young people, supporting girls in school and promoting environmental conservation. He leads Lenity Hearts Organisation with a commitment to transparency, collaboration and growth, guided by leadership rooted in compassion and service. His vision is simple but powerful: when one person rises, a community rises with them.",
     linkedin: "https://www.linkedin.com/in/ssekyewa-jessy-20a4b0206/",
-    photo: "/images/team/jessy-ssekyewa.jpg",
+    photo: "/images/team/jessy-ssekyewa-kavuma.jpg",
   },
   {
     name: "Namugerwa Elizabeth",
     role: "Co-Founder & Vice Executive Director",
     email: "elizabethbethliz001@gmail.com",
-    bio: "Elizabeth is a co-founder and the Vice Executive Director of Lenity Hearts Organisation, with a strong passion for community transformation, women and children empowerment, and economic development. She is known for her brilliance, determination, and hardworking nature, bringing thoughtful insight and guidance to the organisation's programmes and strategic direction. In her leadership role, Elizabeth supports initiatives that promote sustainable livelihoods, social inclusion, and long-term community impact, driven by her belief in empowering people to build better futures for themselves and their communities.",
+    photo: "/images/team/elizabeth-namugerwa.jpg",
+    bio: "Elizabeth is a co-founder and the Vice Executive Director of Lenity Hearts Organisation. She is passionate about community transformation, the empowerment of women and children, and economic development. Determined and hardworking, she brings thoughtful insight and guidance to the organisation's programmes and strategic direction. She champions initiatives that promote sustainable livelihoods, social inclusion and long-term community impact, driven by her belief that people can build better futures for themselves and their communities.",
   },
   {
     name: "Muwanguzi Moses",
     role: "Co-Founder & Secretary",
     email: "muwanguzimoses.org@gmail.com",
-    bio: "Moses is a farmer, leader, procurement professional, and strong supporter of sustainable development. He is deeply passionate about environment protection and community empowerment. At Lenity Hearts Organisation, he ensures coordination, communication, and organisational structure within the team. Beyond leadership, Moses is a sportsman and entrepreneur with a heart for service and youth development. He believes that change begins when people are willing to step forward and take responsibility for their communities.",
+    bio: "Moses is a farmer, leader and procurement professional, and a strong supporter of sustainable development. He is deeply passionate about environmental protection and community empowerment. At Lenity Hearts Organisation, he oversees coordination, communication and organisational structure within the team. Beyond his leadership role, Moses is a sportsman and entrepreneur with a heart for service and youth development. He believes change begins when people step forward and take responsibility for their communities.",
     photo: "/images/team/moses-muwanguzi-portrait.jpg",
   },
   {
     name: "Nabibisi Racheal",
     role: "Co-Founder & Finance Secretary / Treasurer",
     email: "rachealrenah092@gmail.com",
-    bio: "Racheal holds a Bachelor's Degree in Arts with Education from Makerere University and is a professional teacher. She is passionate about children's welfare, women empowerment, and strengthening community well-being. As the organisation's Treasurer, she maintains financial accountability and ensures transparency in all resource management. She also oversees welfare and support systems during community activities. Racheal values dignity, respect, and professionalism — and she brings warmth, clarity, and structure to the work we do.",
+    photo: "/images/team/racheal-nabibisi.jpg",
+    bio: "Racheal is a professional teacher with a Bachelor of Arts with Education from Makerere University. She is passionate about children's welfare, women's empowerment and community well-being. As Treasurer, she keeps the organisation's finances accountable and ensures transparency in how every resource is managed. She also oversees welfare and support during community activities. Racheal values dignity, respect and professionalism, and brings warmth, clarity and structure to the team's work.",
   },
   {
     name: "Nakanjako Patricia Pamela",
     role: "Public Relations Officer",
     email: "patriciapamnakanjako@gmail.com",
+    photo: "/images/team/patricia-nakanjako.jpg",
   },
   {
     name: "Nakakembo Brenda",

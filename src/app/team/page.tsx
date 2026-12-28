@@ -53,7 +53,7 @@ export default function TeamPage() {
               <li key={m.name}>
                 <article className="flex h-full flex-col rounded-2xl border bg-card p-6 sm:p-7 md:p-9">
                   <div className="flex flex-col items-start gap-4 min-[400px]:flex-row min-[400px]:items-center min-[400px]:gap-5">
-                    <Avatar name={m.name} photo={m.photo} className="size-24 shrink-0 text-2xl" sizes="96px" />
+                    <Avatar name={m.name} photo={m.photo} className="size-24 shrink-0 text-2xl sm:size-28" sizes="112px" />
                     <div className="min-w-0">
                       <h3 className="text-2xl font-medium text-foreground">{m.name}</h3>
                       <p className="mt-1 font-semibold text-secondary">{m.role}</p>

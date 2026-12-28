@@ -278,14 +278,14 @@ export default function HomePage() {
                 </blockquote>
                 <figcaption className="mt-3 flex items-center gap-3 text-sm text-muted-foreground">
                   <Image
-                    src="/images/team/jessy-ssekyewa.jpg"
+                    src="/images/team/jessy-ssekyewa-kavuma.jpg"
                     alt=""
                     width={36}
                     height={36}
                     className="size-9 rounded-full object-cover object-[center_20%]"
                   />
                   <span>
-                    <strong className="font-semibold text-foreground">Ssekyewa Jessy</strong> · Co-Founder & Executive
+                    <strong className="font-semibold text-foreground">Ssekyewa Jessy Kavuma</strong> · Co-Founder & Executive
                     Director
                   </span>
                 </figcaption>
