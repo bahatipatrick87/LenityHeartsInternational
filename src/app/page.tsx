@@ -7,13 +7,11 @@ import {
   CircleCheck,
   Droplets,
   Eye,
-  GraduationCap,
   HandHeart,
   Handshake,
   Heart,
   Layers,
   Quote,
-  School,
   ShieldCheck,
   Sprout,
   Target,
@@ -37,8 +35,26 @@ import jessyTreePlanting from "@/assets/jessy-tree-planting.jpg";
 import jessyKigali from "@/assets/jessy-kigali-business-show.jpg";
 import treePlantingChildren from "@/assets/tree-planting-children.jpg";
 
-const statIcons = [TreePine, School, GraduationCap, Heart];
-const highlights = [...heiStats, menstrualHealthStats[0]];
+const impact = [
+  {
+    href: "/programmes#hei",
+    icon: TreePine,
+    title: "Hearts for the Earth Initiative",
+    text: "Fruit trees planted in schools, feeding pupils and greening their communities.",
+    tone: "text-secondary bg-secondary-soft",
+    value: "text-secondary",
+    stats: heiStats,
+  },
+  {
+    href: "/programmes#menstrual-health",
+    icon: Droplets,
+    title: "Menstrual Health Initiative",
+    text: "Sanitary products and health education so girls can stay in school with dignity.",
+    tone: "text-mhasi bg-mhasi-soft",
+    value: "text-mhasi",
+    stats: menstrualHealthStats,
+  },
+];
 const latestMhasi = mhasiUpdates[0];
 
 const programmes = [
@@ -109,7 +125,7 @@ export default function HomePage() {
           className="pointer-events-none absolute inset-0 opacity-[0.07] [background-image:radial-gradient(white_1px,transparent_1px)] [background-size:22px_22px]"
           aria-hidden="true"
         />
-        <div className="container-page relative grid items-center gap-16 pb-24 pt-14 md:pt-20 lg:grid-cols-[1.05fr_0.95fr] lg:pb-32">
+        <div className="container-page relative grid items-center gap-16 pb-16 pt-14 md:pt-20 lg:grid-cols-[1.05fr_0.95fr] lg:pb-24">
           <div className="animate-fade-up">
             <p className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-4 py-1.5 text-sm text-white/85">
               <span className="relative flex size-2">
@@ -176,35 +192,6 @@ export default function HomePage() {
               </span>
               <ArrowRight className="size-4 shrink-0 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
             </Link>
-          </div>
-        </div>
-      </section>
-
-      {/* ---------------------------------------------------------------- Impact numbers */}
-      <section aria-labelledby="results-heading" className="relative z-10 -mt-12">
-        <div className="container-page">
-          <div className="rounded-2xl border bg-card p-6 shadow-[0_24px_60px_-30px_hsl(214_60%_20%/0.45)] md:p-8">
-            <h2 id="results-heading" className="sr-only">
-              Programme results so far
-            </h2>
-            <dl className="grid grid-cols-2 gap-6 lg:grid-cols-4 lg:divide-x lg:divide-border">
-              {highlights.map((s, i) => {
-                const Icon = statIcons[i];
-                return (
-                  <div key={s.label} className="flex items-center gap-4 lg:px-6 lg:first:pl-0">
-                    <span className="hidden size-12 shrink-0 place-items-center rounded-xl bg-secondary-soft text-secondary sm:grid">
-                      <Icon className="size-6" aria-hidden="true" />
-                    </span>
-                    <div className="flex flex-col">
-                      <dt className="text-sm text-muted-foreground">{s.label}</dt>
-                      <dd className="order-first font-display text-4xl font-medium leading-none text-primary md:text-5xl">
-                        {s.value}
-                      </dd>
-                    </div>
-                  </div>
-                );
-              })}
-            </dl>
           </div>
         </div>
       </section>
@@ -376,8 +363,52 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* ---------------------------------------------------------------- Our impact */}
+      <section id="impact" className="section-y scroll-mt-24 bg-muted">
+        <div className="container-page">
+          <SectionHeading
+            align="center"
+            eyebrow="Our impact"
+            title="Results so far"
+            description="What our programmes have achieved so far, together with the schools, families and volunteers we work with."
+          />
+          <div className="mt-14 grid gap-6 lg:grid-cols-2">
+            {impact.map((p) => (
+              <article key={p.href} className="flex flex-col rounded-2xl border bg-card p-7 md:p-9">
+                <div className="flex items-start gap-4">
+                  <span className={`grid size-12 shrink-0 place-items-center rounded-xl ${p.tone}`}>
+                    <p.icon className="size-6" aria-hidden="true" />
+                  </span>
+                  <div>
+                    <h3 className="text-2xl font-medium leading-snug text-foreground">{p.title}</h3>
+                    <p className="mt-1 leading-relaxed text-muted-foreground">{p.text}</p>
+                  </div>
+                </div>
+                <dl className="mt-8 grid flex-1 grid-cols-3 gap-4 border-t pt-8">
+                  {p.stats.map((s) => (
+                    <div key={s.label} className="flex flex-col">
+                      <dt className="mt-2 text-sm leading-snug text-muted-foreground">{s.label}</dt>
+                      <dd className={`order-first font-display text-3xl font-medium leading-none sm:text-4xl md:text-5xl ${p.value}`}>
+                        {s.value}
+                      </dd>
+                    </div>
+                  ))}
+                </dl>
+                <Link
+                  href={p.href}
+                  className="mt-8 inline-flex min-h-11 items-center gap-1.5 self-start text-sm font-semibold text-primary hover:underline"
+                >
+                  See the programme <ArrowRight className="size-4" aria-hidden="true" />
+                  <span className="sr-only">: {p.title}</span>
+                </Link>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* ---------------------------------------------------------------- Campaign spotlight */}
-      <section className="pb-20 md:pb-28">
+      <section className="section-y">
         <div className="container-page">
           <div className="grid overflow-hidden rounded-[2rem] bg-mhasi-soft lg:grid-cols-[0.95fr_1.05fr]">
             <div className="relative min-h-72">
