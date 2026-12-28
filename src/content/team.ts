@@ -52,6 +52,7 @@ export const leaders: Leader[] = [
   {
     name: "Nakakembo Brenda",
     role: "Programmes Manager",
+    bio: "Brenda is the Programmes Manager of Lenity Hearts Organisation. She oversees the planning and delivery of LHO's programmes, including the Hearts for the Earth Initiative, the Menstrual Health Initiative and MHASI 2026, and Skills for Economic Empowerment. Working closely with communities, volunteers and partners, she helps turn plans into practical action on the ground, follows progress and makes sure each activity responds to real local needs.",
     email: "brendahpercy@gmail.com",
   },
 ];
